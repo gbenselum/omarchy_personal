@@ -78,7 +78,7 @@ add_pkgs=(
   fcitx5-mozc fcitx5-hangul fcitx5-chinese-addons fcitx5-chewing
   google-chrome brave-origin-bin ladybird-bin
   opencode opencode-desktop antigravity antigravity-cli pi-coding-agent
-  playwright-cli uv
+  playwright-cli uv forgejo-cli
   folio omaview papers ghostscript xdg-user-dirs freebuff
 )
 missing=()

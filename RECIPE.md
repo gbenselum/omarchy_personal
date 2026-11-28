@@ -40,7 +40,7 @@ Installed via `omarchy pkg add` (Arch/Omarchy repos):
 - Omarchy extras: `omarchy-hyprland-titlebars`, `omarchy-power-profiles-daemon`, `omarchy-screensaver`, `omarchy-local-ai`, `omarchy-themes-loops`
 - Input methods: `fcitx5-mozc`, `fcitx5-hangul`, `fcitx5-chinese-addons`, `fcitx5-chewing`
 - Browsers: `google-chrome`, `brave-origin-bin`, `ladybird-bin`
-- Agents/dev: `opencode`, `opencode-desktop`, `antigravity`, `antigravity-cli`, `pi-coding-agent`, `playwright-cli`, `uv`, `github-cli` (installed via `omarchy-pkg-add-curated`)
+- Agents/dev: `opencode`, `opencode-desktop`, `antigravity`, `antigravity-cli`, `pi-coding-agent`, `playwright-cli`, `uv`, `github-cli` (installed via `omarchy-pkg-add-curated`), `forgejo-cli` (binary `fj`, for the Forgejo server in pik8s)
 - Apps: `folio`, `omaview`, `papers`, `ghostscript`, `xdg-user-dirs`, `freebuff`
 
 `papers`, `ghostscript`, and `xdg-user-dirs` were marked explicit after the default app swap (evince/nautilus → Papers/Folio). The Artcraft launchers (`ai.storyteller.artcraft-launcher`, `wordcraft`, `photocraft`, `deckcraft`, `gridcraft`) were installed from local `.pkg.tar.zst` files — see manual steps.
@@ -123,6 +123,7 @@ omarchy webapp install X https://x.com/ x
 omarchy install dev-env node           # mise
 mise use -g node@26.13.1
 omarchy-pkg-add-curated github-cli     # gh; curated so no password in the local session
+omarchy pkg add forgejo-cli            # fj; Forgejo CLI for the pik8s server
 
 # gws: verify the checksum before installing
 asset=google-workspace-cli-x86_64-unknown-linux-gnu.tar.gz
@@ -138,8 +139,9 @@ tar -xzf "$asset" && install -m 755 gws ~/.local/bin/gws
 2. Install the Artcraft packages from the files downloaded in `~/Downloads` / `~/.cache/artcraft-launcher/downloads` via the Artcraft launcher.
 3. Sign in to Chrome, Brave Origin, and Ladybird; approve Google web apps in the browser profile.
 4. `gws auth setup` (needs `gcloud`) or place `~/.config/gws/client_secret.json` and run `gws auth login`.
-5. Fingerprint and dictation invites appear through Omarchy's post-update hooks; set them up if you want them.
-6. Log out and back in so the shell/bar plugin changes fully load.
+5. `fj auth login -H https://<forgejo-host>` (or `fj auth add-token -H https://<forgejo-host>`) to authenticate `fj` against the pik8s Forgejo instance.
+6. Fingerprint and dictation invites appear through Omarchy's post-update hooks; set them up if you want them.
+7. Log out and back in so the shell/bar plugin changes fully load.
 
 ## Verify
 

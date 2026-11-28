@@ -51,6 +51,7 @@ pi-coding-agent
 playwright-cli
 uv
 github-cli
+forgejo-cli
 
 # Everyday apps (kept after trimming preinstalls)
 folio

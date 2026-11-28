@@ -23,7 +23,7 @@ This is a **personal snapshot**, not an official Omarchy package. It was capture
 - **Browser-heavy**: Chrome is default, with Brave Origin and Ladybird installed alongside. Google web apps (Gmail, Contacts, Maps, Messages, Photos) and X have dedicated launchers.
 - **Multilingual input**: fcitx5 with chewing, hangul, mozc, and Chinese addons.
 - **Bar with a world view**: five city clocks (Buenos Aires, London, Dubai, Tokyo, Los Angeles), weather, update indicator, and the Free Space / Notification Center / Omaplug / Exposé / Omacast plugins. Tailscale widget is enabled; lock after 5 minutes, screensaver after 2.5.
-- **Developer machine**: Podman, Node 26 via mise, OpenCode (+ desktop), Antigravity (+ CLI), Playwright CLI, uv, pi, GitHub CLI (`gh`), and the `gws` Google Workspace CLI in `~/.local/bin`. Git commits use Gabriel Benselum &lt;gbenselum@gmail.com&gt;.
+- **Developer machine**: Podman, Node 26 via mise, OpenCode (+ desktop), Antigravity (+ CLI), Playwright CLI, uv, pi, GitHub CLI (`gh`), Forgejo CLI (`fj`) for the personal server in pik8s, and the `gws` Google Workspace CLI in `~/.local/bin`. Git commits use Gabriel Benselum &lt;gbenselum@gmail.com&gt;.
 - **Local AI and extras**: Omarchy local AI, Owe with a theme-sync hook, Artcraft's Craft suite, Tailscale, fwupd, and a pile of small utilities (`omasnap`, `disktree`, `gliff`, `vi`, …).
 
 ## Using it

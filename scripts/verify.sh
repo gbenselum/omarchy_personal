@@ -49,6 +49,7 @@ done
 check 'shell.json parses' jq -e . ~/.config/omarchy/shell.json
 check 'gws 0.22.5 in PATH' bash -c 'gws --version 2>/dev/null | grep -q 0.22.5'
 check 'gh installed' command -v gh
+check 'forgejo-cli installed (fj)' command -v fj
 for app in Gmail 'Google Contacts' 'Google Maps' 'Google Messages' 'Google Photos' X; do
   check "launcher: $app" test -f "$HOME/.local/share/applications/$app.desktop"
 done
