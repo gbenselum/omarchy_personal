@@ -1,0 +1,73 @@
+# Top-level packages I added on top of a stock Omarchy install.
+# Transitive dependencies are intentionally omitted. See pacman-transactions.txt for raw commands.
+# Generated: 2026-11-28
+
+# Graphics / firmware
+vulkan-radeon
+fwupd
+
+# System, services, utilities
+omasnap
+owe
+owe-lockfeed
+vi
+disktree-bin
+gliff
+xorg-xsetroot
+xorg-xrandr
+qtengine
+rtkit
+kmscon
+podman
+crun
+tailscale
+cmake
+
+# Omarchy extras
+omarchy-hyprland-titlebars
+omarchy-power-profiles-daemon
+omarchy-screensaver
+omarchy-local-ai
+omarchy-themes-loops
+omarchy-settings
+
+# Multilingual input (fcitx5)
+fcitx5-mozc
+fcitx5-hangul
+fcitx5-chinese-addons
+fcitx5-chewing
+
+# Browsers
+google-chrome
+brave-origin-bin
+ladybird-bin
+
+# Agents / developer tools
+opencode
+opencode-desktop
+antigravity
+antigravity-cli
+pi-coding-agent
+playwright-cli
+uv
+github-cli
+
+# Everyday apps (kept after trimming preinstalls)
+folio
+omaview
+papers
+ghostscript
+xdg-user-dirs
+freebuff
+
+# Installed from locally downloaded .pkg.tar.zst via Artcraft launcher (not in a public repo; not auto-installed)
+ai.storyteller.artcraft-launcher
+ai.storyteller.wordcraft
+ai.storyteller.photocraft
+ai.storyteller.deckcraft
+ai.storyteller.gridcraft
+
+# Marked explicit (were already present as dependencies, promoted by the app swap)
+# papers
+# ghostscript
+# xdg-user-dirs

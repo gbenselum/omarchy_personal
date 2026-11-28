@@ -1,0 +1,25 @@
+# Non-pacman tooling captured on 2026-11-28
+
+node        26.13.1   (mise, global: mise use -g node@26.13.1)
+gws         0.22.5    (GitHub release binary in ~/.local/bin/gws)
+gws sha256  de78ecdbd2f1a84cca0063a7ecbc440240fc14b6ebccbb17f4646b792a8c5c1f
+gws url     https://github.com/googleworkspace/cli/releases/download/v0.22.5/google-workspace-cli-x86_64-unknown-linux-gnu.tar.gz
+
+# Omarchy state captured from the live machine
+theme            ethereal
+default browser  chrome
+default terminal foot
+default editor   nvim
+default agent    opencode
+font base size   12
+idle lock        300 seconds
+screensaver      150 seconds
+preinstalls      removed (marker: ~/.local/state/omarchy/preinstalls-removed)
+
+# Web app launchers in config/applications/
+Gmail              https://mail.google.com
+Google Contacts    https://contacts.google.com/
+Google Maps        https://maps.google.com
+Google Messages    https://messages.google.com/web/conversations
+Google Photos      https://photos.google.com/
+X                  https://x.com/

@@ -1,0 +1,53 @@
+# Top-level packages I deliberately removed. Auto-removed dependencies are listed separately below.
+# Generated: 2026-11-28
+
+# Early cleanups
+tensaku
+dua-cli
+
+# Default-app swap and GNOME leftovers
+evince
+sushi
+nautilus
+nautilus-python
+yaru-icon-theme
+imv
+mpv-mpris
+gjs
+glycin-gtk4
+gnome-autoar
+gnome-desktop-4
+localsearch
+simde
+uthash
+xdg-user-dirs-gtk
+
+# Agents / apps tried and dropped
+openai-codex
+obs-studio
+xournalpp
+
+# Omarchy preinstall bundle (state marker: ~/.local/state/omarchy/preinstalls-removed)
+aether
+cliamp
+libreoffice-fresh
+pinta
+obsidian
+omacut
+monologue
+omacalc
+omawrite
+hype
+signed
+fantasi
+flowtunes
+
+# Removed automatically by pacman alongside the transactions above
+# gst-plugin-gtk hyprwayland-scanner simdutf yt-dlp-ejs
+# electron43 zxing-cpp zint xmlsec redland rasqal raptor neon lpsolve
+# libzmf libwps libvisio libstaroffice libqxp libpagemaker liborcus libixion
+# libodfgen libnumbertext libmwaw libmspub libwpd libfreehand libexttextcat
+# libetonyek libepubgen libe-book liblangtag libcmis libcdr libatomic_ops
+# libabw librevenge hunspell clucene argon2 webkit2gtk-4.1 xdg-dbus-proxy
+# woff2 libmanette libavif libyuv hyphen harfbuzz-icu qpdf gtksourceview4
+# rnnoise qrcodegencpp-cmake mbedtls3 libdatachannel libsrtp libjuice cef

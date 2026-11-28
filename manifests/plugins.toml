@@ -1,0 +1,50 @@
+# Shell plugins I installed. Commits are the versions installed on 2026-11-28.
+# `placement` is where the widget appears in ~/.config/omarchy/shell.json.
+
+[[plugin]]
+id = "typecraft.omacast"
+url = "https://github.com/typecraft-dev/oma-cast"
+commit = "283fee52e37e20ae9a1dc4920b441e2a873a1bfb"
+enabled = true
+placement = "shell.json > plugins"
+notes = "Launcher on SUPER+SPACE; Omarchy menu moved to ALT+SPACE."
+
+[[plugin]]
+id = "expose.window-overview"
+url = "https://github.com/kristofferR/omarchy-expose.git"
+commit = "fabd72b7dbdbfcf42fa917f27627f774f950b5bb"
+enabled = true
+placement = "shell.json > plugins"
+notes = "Exposé window overview (plugin reports version 6.5.1)."
+
+[[plugin]]
+id = "io.github.swaits.freespace"
+url = "https://github.com/swaits/omarchy-freespace.git"
+commit = "9f11e92949167768a45be388c14d12ea17eef928"
+enabled = true
+placement = "bar.right"
+notes = "Free disk space in the bar."
+
+[[plugin]]
+id = "omaplug"
+url = "https://github.com/fross100/omaplug.git"
+commit = "f3566678f6f4b4d9911df1ea60588ab22f9f3cc3"
+enabled = true
+placement = "bar.left"
+notes = "Plugin manager widget (version 1.7.4)."
+
+[[plugin]]
+id = "jankeesvw.notification-center"
+url = "https://github.com/jankeesvw/omarchy-notification-center.git"
+commit = "04f604ec3e718c01042735a1052c326b7186edf4"
+enabled = true
+placement = "bar.right"
+notes = "Notification center panel and bar widget."
+
+[[plugin]]
+id = "gabriel.dock"
+url = "local clone of omarchy.dock"
+commit = ""
+enabled = false
+placement = "service (disabled)"
+notes = "My dock edits live in plugins/gabriel.dock/. Stock omarchy.dock is enabled instead."
