@@ -38,7 +38,7 @@ cd ~/Work/omarchy_personal
 ./scripts/verify.sh      # check the result
 ```
 
-`install.sh` backs up any config file it replaces to `~/.config/omarchy_personal-backups/<timestamp>/`. Nothing is pushed to GitHub by default.
+`install.sh` backs up any config file it replaces to `~/.config/omarchy_personal-backups/<timestamp>/`. The GitHub remote is `origin`; the same repo is also mirrored to the personal Forgejo instance as `forgejo` (<http://pik8s.chamois-bonito.ts.net:30080/gabriel/omarchy_personal>). `scripts/git-credential-forgejo` lets git push reuse the token that `fj` stores locally — no token is kept here.
 
 Some steps stay manual by design: signing into browsers, `sudo tailscale up`, Google OAuth for `gws`, installing the Artcraft packages from their downloaded `.pkg.tar.zst` files, and any fingerprint/dictation setup prompts. `RECIPE.md` lists them.
 

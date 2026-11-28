@@ -147,6 +147,29 @@ tar -xzf "$asset" && install -m 755 gws ~/.local/bin/gws
 6. Fingerprint and dictation invites appear through Omarchy's post-update hooks; set them up if you want them.
 7. Log out and back in so the shell/bar plugin changes fully load.
 
+## 8. Forgejo mirror on pik8s
+
+`origin` stays GitHub. Add the same repo on the personal Forgejo instance as a second remote named `forgejo`:
+
+```bash
+fj auth add-token -H http://pik8s.chamois-bonito.ts.net:30080
+fj repo create omarchy_personal -H http://pik8s.chamois-bonito.ts.net:30080 \
+  -d "Personal Omarchy setup: installs, removals, plugins, and a reproducible install recipe" \
+  -r forgejo -p
+```
+
+Forgejo advertises its internal `ROOT_URL` (`forgejo.pik8s.local`) when creating the remote, so point it at the reachable Tailnet address and let git reuse `fj`'s token for pushes:
+
+```bash
+git remote set-url forgejo http://pik8s.chamois-bonito.ts.net:30080/gabriel/omarchy_personal.git
+install -m 755 scripts/git-credential-forgejo ~/.local/bin/git-credential-forgejo
+git config --global "credential.http://pik8s.chamois-bonito.ts.net:30080.helper" \
+  "!$HOME/.local/bin/git-credential-forgejo"
+git push forgejo master
+```
+
+The Forgejo account is `gabriel` (GitHub is `gbenselum`); the helper reads the token from `~/.local/share/forgejo-cli/keys.json`, so no secret lives in this repo.
+
 ## Verify
 
 ```bash
