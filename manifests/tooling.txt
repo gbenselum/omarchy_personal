@@ -16,6 +16,10 @@ idle lock        300 seconds
 screensaver      150 seconds
 preinstalls      removed (marker: ~/.local/state/omarchy/preinstalls-removed)
 
+forgejo host     http://pik8s.chamois-bonito.ts.net:30080
+forgejo version  10.0.3+gitea-1.22.0
+forgejo cli      fj 0.7.0 (Arch extra/forgejo-cli); browser login unsupported, use an application token
+
 # Web app launchers in config/applications/
 Gmail              https://mail.google.com
 Google Contacts    https://contacts.google.com/

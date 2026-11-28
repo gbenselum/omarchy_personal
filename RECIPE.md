@@ -139,7 +139,11 @@ tar -xzf "$asset" && install -m 755 gws ~/.local/bin/gws
 2. Install the Artcraft packages from the files downloaded in `~/Downloads` / `~/.cache/artcraft-launcher/downloads` via the Artcraft launcher.
 3. Sign in to Chrome, Brave Origin, and Ladybird; approve Google web apps in the browser profile.
 4. `gws auth setup` (needs `gcloud`) or place `~/.config/gws/client_secret.json` and run `gws auth login`.
-5. `fj auth login -H https://<forgejo-host>` (or `fj auth add-token -H https://<forgejo-host>`) to authenticate `fj` against the pik8s Forgejo instance.
+5. Authenticate `fj` against the pik8s Forgejo instance at `http://pik8s.chamois-bonito.ts.net:30080`. Forgejo 10.0.3 does not support `fj`'s browser login, so create an application token at `http://pik8s.chamois-bonito.ts.net:30080/user/settings/applications`, then run:
+   ```bash
+   fj auth add-token -H http://pik8s.chamois-bonito.ts.net:30080
+   ```
+   (It prompts for the token; no token is stored in this repo.)
 6. Fingerprint and dictation invites appear through Omarchy's post-update hooks; set them up if you want them.
 7. Log out and back in so the shell/bar plugin changes fully load.
 
